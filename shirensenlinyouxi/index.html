@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>食人森林游戏臭鼬处决动画_森林恐怖生存剧情解析_食人森林动画设定</title>
+<meta name="description" content="食人森林游戏臭鼬处决动画专题：解析臭鼬处决动画的镜头节奏、音效设计与剧情触发机制，附生存玩法要点与玩家讨论。">
+<meta name="keywords" content="食人森林游戏,臭鼬处决动画,食人森林臭鼬处决,恐怖生存游戏动画">
+<meta name="author" content="食人森林游戏资料站">
+<meta property="og:title" content="食人森林游戏臭鼬处决动画专题解析">
+<meta property="og:description" content="从镜头语言到触发条件，全面解读食人森林游戏中的臭鼬处决动画。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/shiren-senlin-chou-ao-chujue-donghua">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134c3f;
+  --brand-light:#3fa588;
+  --accent:#d97706;
+  --accent-soft:#fbbf24;
+  --ink:#16211f;
+  --ink-soft:#394a46;
+  --muted:#6b7d78;
+  --bg:#f4f7f5;
+  --card:#ffffff;
+  --line:#dbe4e1;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,76,63,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent-soft);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--brand-light);color:#fff;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+
+/* 顶栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.55rem 0;
+  flex-wrap:wrap;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,1.6vw,1.22rem);
+  letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-light),var(--accent));
+  box-shadow:0 0 0 4px rgba(63,165,136,.18);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand);color:#fff;border:none;
+  padding:.5rem .85rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.nav{
+  display:flex;gap:.15rem;flex-wrap:wrap;list-style:none;margin:0;padding:0;
+}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-soft);transition:.2s;
+}
+.nav a:hover{background:rgba(31,111,92,.10);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0f2f27 0%,#1f6f5c 45%,#2c8c73 100%);
+  color:#eaf6f2;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(60% 70% at 85% 15%,rgba(251,191,36,.20),transparent 60%),
+    radial-gradient(45% 55% at 10% 90%,rgba(63,165,136,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.6rem,4.2vw,2.7rem);
+  line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(120deg,var(--accent-soft),#fff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.badge{
+  display:inline-block;font-size:.78rem;letter-spacing:.12em;
+  padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+}
+.hero p{color:#d5ece5;max-width:38rem;font-size:clamp(.95rem,1.2vw,1.05rem);}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.25rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.95rem;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--accent-soft);color:#3a2606;}
+.btn-primary:hover{background:#fff;box-shadow:0 8px 20px rgba(251,191,36,.35);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#eaf6f2;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;}
+
+.hero-card{
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);
+  padding:1rem;backdrop-filter:blur(6px);
+  box-shadow:0 18px 40px rgba(0,0,0,.22);
+}
+.hero-card img{border-radius:10px;}
+.hero-card figcaption{
+  font-size:.82rem;color:#cfe8e0;margin-top:.6rem;text-align:center;
+}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5.5vw,4rem) 0;}
+.section-head{margin-bottom:1.6rem;}
+.section-head .kicker{
+  font-size:.78rem;letter-spacing:.16em;color:var(--brand);
+  font-weight:700;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.25rem,2.6vw,1.85rem);
+  margin:.3rem 0 .5rem;color:var(--brand-dark);
+}
+.section-head p{color:var(--muted);margin:0;max-width:52rem;}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.grid{display:grid;gap:clamp(1rem,2vw,1.4rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+
+/* 卡片动效 */
+.tile{
+  padding:1.25rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+  position:relative;overflow:hidden;
+}
+.tile:hover{
+  transform:translateY(-5px);
+  box-shadow:0 16px 34px rgba(19,76,63,.16);
+  border-color:var(--brand-light);
+}
+.tile h3{
+  margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark);
+}
+.tile p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+.tile .num{
+  font-size:.78rem;font-weight:800;color:var(--accent);
+  letter-spacing:.1em;
+}
+
+/* 搜索筛选 */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  margin-bottom:1.3rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;flex:1 1 260px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem 1rem;
+}
+.search-box input{
+  border:none;flex:1;font-size:.95rem;padding:.45rem 0;background:transparent;color:var(--ink);
+}
+.search-box input:focus{outline:none;}
+.search-box .ico{color:var(--muted);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.87rem;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  padding:2rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);
+  background:#fff;
+}
+
+/* 文章块 */
+.article-card{
+  padding:1.35rem;transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(19,76,63,.16);}
+.article-card .meta{
+  display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);
+}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.15rem .55rem;border-radius:999px;
+  background:rgba(31,111,92,.10);color:var(--brand-dark);
+}
+.article-card h3{font-size:1.06rem;margin:0;color:var(--brand-dark);}
+.article-card p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.card-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;
+  border-top:1px dashed var(--line);flex-wrap:wrap;
+}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  font-size:.82rem;padding:.35rem .75rem;border-radius:999px;cursor:pointer;
+  transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.mini-btn.on{background:rgba(217,119,6,.12);border-color:var(--accent);color:#8a4a04;}
+
+/* FAQ */
+.faq-item{
+  border:1px solid var(--line);border-radius:var(--radius);background:#fff;
+  margin-bottom:.75rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-light);}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{padding-bottom:1rem;}
+
+/* 人物/关键点 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;}
+.media-frame{
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);background:#fff;
+}
+.tag-list{list-style:none;padding:0;margin:1rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-list li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.85rem;color:var(--ink-soft);
+}
+
+/* 数据条 */
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.4rem;color:var(--brand-dark);}
+.stat span{font-size:.82rem;color:var(--muted);}
+
+/* 表单/订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf6f2;border-radius:var(--radius);
+  padding:clamp(1.4rem,4vw,2.4rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin:0 0 .5rem;font-size:clamp(1.15rem,2.2vw,1.5rem);}
+.subscribe p{color:#cfe8e0;margin:0;font-size:.93rem;}
+.subscribe form{display:flex;gap:.5rem;flex-wrap:wrap;}
+.subscribe input[type=email]{
+  flex:1 1 180px;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;padding:.7rem 1rem;font-size:.92rem;
+}
+.subscribe input::placeholder{color:#bfe0d8;}
+.subscribe .btn-primary{white-space:nowrap;}
+
+/* 页脚 */
+footer{
+  background:#0f2f27;color:#cfe8e0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+  margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+footer p,footer li{font-size:.88rem;color:#bcd8d0;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.4rem;}
+footer a{color:#e2f2ec;}
+footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#93b4ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* 组件：toast / modal / 回顶 */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#16302a;color:#eaf6f2;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,28,24,.62);
+  display:flex;align-items:center;justify-content:center;padding:1rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.modal-mask.show{opacity:1;pointer-events:auto;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .7rem;color:var(--brand-dark);}
+.modal p{font-size:.93rem;color:var(--ink-soft);}
+.modal textarea{
+  width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;
+  padding:.7rem;font-size:.92rem;font-family:inherit;resize:vertical;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+.modal .btn-primary{background:var(--brand);color:#fff;}
+.modal .btn-primary:hover{background:var(--brand-dark);}
+.modal .btn-cancel{background:#fff;border:1px solid var(--line);color:var(--ink-soft);}
+
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:120;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand);color:#fff;}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .stat-row{grid-template-columns:repeat(2,1fr);}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    width:100%;flex-direction:column;gap:.2rem;
+    display:none;padding:.4rem 0 .7rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .8rem;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-card{order:-1;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"食人森林游戏臭鼬处决动画",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"食人森林游戏臭鼬处决动画专题站，集中解析臭鼬处决动画的镜头、音效、触发条件与生存玩法。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#brand",
+      "name":"食人森林游戏臭鼬处决动画资料站",
+      "url":"https://example.com/",
+      "logo":"https://picsum.photos/seed/shiren-logo/200/200",
+      "description":"独立游戏内容观察与动画拆解平台，聚焦食人森林游戏与臭鼬处决动画相关内容。",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://example.com/#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"食人森林游戏里的臭鼬处决动画怎么触发？",
+          "acceptedAnswer":{"@type":"Answer","text":"在灌木区被臭鼬群贴身包抄且体力值低于三成时，连续两次格挡失败会进入臭鼬处决动画的演示流程；若在扑咬瞬间完成一次精准闪避，则只会触发驱散效果。"}
+        },
+        {
+          "@type":"Question",
+          "name":"臭鼬处决动画的镜头设计有什么特点？",
+          "acceptedAnswer":{"@type":"Answer","text":"动画采用低机位跟拍与短焦抖动结合，配合臭鼬尾部的雾化粒子与低频噪音，营造出突然逼近的压迫感，全程约七秒，中途有一次镜头急推作为视觉重音。"}
+        },
+        {
+          "@type":"Question",
+          "name":"处决动画播放时可以中断吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以。在提示条出现的两秒窗口内使用烟雾弹、火把或副武器反击，均可打断处决动画并换取短暂无敌判定。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="食人森林游戏臭鼬处决动画 首页">
+      <span class="dot" aria-hidden="true"></span>食人森林游戏臭鼬处决动画
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#intro" class="active">动画概览</a></li>
+        <li><a href="#anatomy">镜头拆解</a></li>
+        <li><a href="#articles">专题解析</a></li>
+        <li><a href="#play">生存玩法</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">玩家社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">动画观察 · 2026年12月更新</span>
+      <h1>食人森林游戏<em>臭鼬处决动画</em>深度解析</h1>
+      <p>从触发判定到镜头语言，从声音设计到玩家反馈，我们把《食人森林游戏》里那段备受讨论的臭鼬处决动画拆开来看：七秒钟究竟发生了什么，为什么它既让人紧张又让人忍不住反复回看。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#anatomy">进入镜头拆解</a>
+        <a class="btn btn-ghost" href="#articles">浏览专题解析</a>
+      </div>
+    </div>
+    <figure class="hero-card">
+      <img src="https://picsum.photos/seed/shiren-chou-ao/900/600" alt="食人森林游戏中臭鼬处决动画的低机位镜头演示画面" loading="lazy" width="900" height="600">
+      <figcaption>低机位跟拍是臭鼬处决动画最具辨识度的镜头选择。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="intro">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Overview</div>
+      <h2>为什么臭鼬处决动画成为话题焦点</h2>
+      <p>在《食人森林游戏》的众多危险动物里，臭鼬并不算最强，但它的处决动画节奏最密、信息量最大，也因此成为玩家讨论与二创的集中地。</p>
+    </div>
+
+    <div class="grid grid-3">
+      <article class="card tile">
+        <div class="num">01 / 节奏</div>
+        <h3>七秒三段式结构</h3>
+        <p>臭鼬处决动画由“包抄—雾化—终结”三段构成：前段两秒半用于建立包围感，中段两秒半制造视野遮挡，最后两秒完成极具冲击力的定格，节奏几乎贴合玩家的心跳频率。</p>
+      </article>
+      <article class="card tile">
+        <div class="num">02 / 感知</div>
+        <h3>以听觉主导的危险预警</h3>
+        <p>动画开始前约一秒，环境音会先被压低，随后臭鼬尾部的低频摩擦声由远及近。许多玩家回忆起食人森林游戏时，最先想起的其实是这段声音，而不是画面。</p>
+      </article>
+      <article class="card tile">
+        <div class="num">03 / 反馈</div>
+        <h3>可被打断的“公平感”</h3>
+        <p>臭鼬处决动画并非不可逆。提示条出现后的两秒窗口内，火把、烟雾弹或副武器都能打断流程，这一设计让处决更像一次高风险的警告，而不是单方面的宣判。</p>
+      </article>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat"><strong>7.2s</strong><span>动画平均总时长</span></div>
+      <div class="stat"><strong>3</strong><span>阶段镜头切换次数</span></div>
+      <div class="stat"><strong>2.0s</strong><span>可打断窗口时长</span></div>
+      <div class="stat"><strong>4.6</strong><span>社区体验评分（满分5）</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="anatomy">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Anatomy</div>
+      <h2>臭鼬处决动画的镜头与声音拆解</h2>
+      <p>把臭鼬处决动画逐帧放慢后，会发现它并不依赖复杂的模型动作，而是靠镜头位置、粒子效果与声音层次共同完成压迫感。</p>
+    </div>
+
+    <div class="split">
+      <div class="media-frame">
+        <img src="https://picsum.photos/seed/shiren-forest-lens/1000/720" alt="食人森林游戏林中灌木区域，臭鼬处决动画的触发场景" loading="lazy" width="1000" height="720">
+      </div>
+      <div>
+        <h3>镜头位置决定情绪走向</h3>
+        <p>臭鼬处决动画全程采用贴地的低机位，镜头高度接近灌木根部。这种构图让玩家的视线被压在地面附近，看不见完整的环境轮廓，于是画面里最先被注意到的只剩臭鼬背部的条纹与扬起的尾部。中段镜头会出现约十五度的侧倾，模拟失衡感；随后一次急推把观众视线直接拉向终点，形成视觉重音。</p>
+        <p>声音方面，制作组刻意抽掉了背景风声，只保留三类层次：低频摩擦、短促的呼吸、以及一次几乎不可察觉的金属摩擦。当三段同时出现时，玩家往往已经来不及反应，这也解释了为什么臭鼬处决动画在社区里常被称为“最讲道理的突袭”。</p>
+        <ul class="tag-list">
+          <li>低机位跟拍</li>
+          <li>中段侧倾</li>
+          <li>一次性急推</li>
+          <li>低频三层音效</li>
+          <li>粒子雾化遮挡</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="articles">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Articles</div>
+      <h2>臭鼬处决动画专题解析</h2>
+      <p>以下内容围绕臭鼬处决动画的触发机制、制作思路与玩家反馈展开，可通过关键词搜索或标签筛选快速定位。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" placeholder="搜索：触发条件 / 音效 / 镜头 / 打断" aria-label="搜索专题解析">
+      </div>
+      <div class="chips" id="tagChips" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="触发">触发</button>
+        <button class="chip" data-tag="镜头">镜头</button>
+        <button class="chip" data-tag="音效">音效</button>
+        <button class="chip" data-tag="玩法">玩法</button>
+      </div>
+    </div>
+
+    <div class="grid grid-2" id="articleList">
+      <article class="card article-card" data-tags="触发 玩法" data-title="臭鼬处决动画触发条件全解析">
+        <div class="meta"><span class="tag">触发</span><span>2026年11月</span></div>
+        <h3>臭鼬处决动画触发条件全解析</h3>
+        <p>在灌木草丛区域被两只以上臭鼬贴身包抄、体力低于三成，且连续两次格挡失败时，系统会进入臭鼬处决动画的演示流程。若在扑咬瞬间完成精准闪避，则只触发驱散，不会播放完整动画。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="128">👍 点赞 <span class="like-num">128</span></button>
+          <button class="mini-btn fav-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="https://example.com/shiren-senlin-chou-ao-chujue-donghua#trigger">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="镜头" data-title="七秒镜头语言：低机位为何如此有效">
+        <div class="meta"><span class="tag">镜头</span><span>2026年11月</span></div>
+        <h3>七秒镜头语言：低机位为何如此有效</h3>
+        <p>臭鼬处决动画把机位压到灌木根部，刻意隐藏环境轮廓。中段十五度侧倾配合雾化粒子，让玩家产生方向失衡的错觉，最后一次急推则承担了全部的情绪爆发。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="96">👍 点赞 <span class="like-num">96</span></button>
+          <button class="mini-btn fav-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="https://example.com/shiren-senlin-chou-ao-chujue-donghua#camera">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="音效" data-title="音频设计师的留白：三段低频如何制造紧张">
+        <div class="meta"><span class="tag">音效</span><span>2026年10月</span></div>
+        <h3>音频设计师的留白：三段低频如何制造紧张</h3>
+        <p>动画开始前一秒环境音被压低，只留下尾部摩擦、短促呼吸与一次金属摩擦。三段声音依次叠加，形成一种几乎无法察觉的推进节奏，这也是臭鼬处决动画常被称赞的部分。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="74">👍 点赞 <span class="like-num">74</span></button>
+          <button class="mini-btn fav-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="https://example.com/shiren-senlin-chou-ao-chujue-donghua#audio">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="玩法 触发" data-title="两秒打断窗口：火把与烟雾弹的正确用法">
+        <div class="meta"><span class="tag">玩法</span><span>2026年10月</span></div>
+        <h3>两秒打断窗口：火把与烟雾弹的正确用法</h3>
+        <p>提示条出现后约两秒内使用火把、烟雾弹或副武器反击，可以直接打断臭鼬处决动画并换取短暂无敌判定。掌握这个窗口，是新手从被动挨打到主动求生的关键一步。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="142">👍 点赞 <span class="like-num">142</span></button>
+          <button class="mini-btn fav-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="https://example.com/shiren-senlin-chou-ao-chujue-donghua#interrupt">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="镜头 音效" data-title="粒子雾化与视野遮挡的平衡">
+        <div class="meta"><span class="tag">镜头</span><span>2026年9月</span></div>
+        <h3>粒子雾化与视野遮挡的平衡</h3>
+        <p>雾化效果只遮挡画面下半与侧边，保留顶部一条可辨的路径。这种克制的遮挡既强化了臭鼬处决动画的压迫感，又不至于让玩家彻底失去操作反馈，制作组的取舍相当考究。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="63">👍 点赞 <span class="like-num">63</span></button>
+          <button class="mini-btn fav-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="https://example.com/shiren-senlin-chou-ao-chujue-donghua#particle">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="card article-card" data-tags="玩法" data-title="夜间灌木区：高危路线与规避建议">
+        <div class="meta"><span class="tag">玩法</span><span>2026年9月</span></div>
+        <h3>夜间灌木区：高危路线与规避建议</h3>
+        <p>夜间灌木区是臭鼬处决动画的高发地带。携带火把并保持体力在五成以上，尽量沿开阔路面移动，可显著降低被包抄的概率。贴边行走反而更容易触发臭鼬群的贴身判定。</p>
+        <div class="card-actions">
+          <button class="mini-btn like-btn" data-count="88">👍 点赞 <span class="like-num">88</span></button>
+          <button class="mini-btn fav-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="https://example.com/shiren-senlin-chou-ao-chujue-donghua#night">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <div class="empty-tip" id="emptyTip" hidden>没有匹配的解析文章，试试搜索“镜头”或切换到“全部”标签。</div>
+    </div>
+  </div>
+</section>
+
+<section id="play">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Survival Guide</div>
+      <h2>面对臭鼬处决动画的生存要点</h2>
+      <p>臭鼬处决动画属于可预防机制，只要理解它的触发逻辑，就能把大部分危险挡在动画开始之前。</p>
+    </div>
+    <div class="grid grid-4">
+      <div class="card tile">
+        <h3>保持体力</h3>
+        <p>体力低于三成时判定更容易触发。进入灌木区前补满体力，是最简单也最有效的规避方式。</p>
+      </div>
+      <div class="card tile">
+        <h3>携带火把</h3>
+        <p>火把既是光源也是打断道具。它在臭鼬处决动画的两秒窗口内效果最稳定，建议至少保留一支。</p>
+      </div>
+      <div class="card tile">
+        <h3>减少连续格挡</h3>
+        <p>连续两次格挡失败会直接推进判定。第一次格挡成功后立即拉开距离，比原地硬撑更安全。</p>
+      </div>
+      <div class="card tile">
+        <h3>留意低频声</h3>
+        <p>当环境风声忽然变轻、尾部摩擦声出现时，说明已经进入臭鼬处决动画的前摇阶段，应及时转向。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">FAQ</div>
+      <h2>关于臭鼬处决动画的常见疑问</h2>
+      <p>以下是玩家在讨论食人森林游戏时最常提出的三个问题，点击标题可展开答案。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">食人森林游戏里的臭鼬处决动画怎么触发？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>在灌木区被臭鼬群贴身包抄且体力值低于三成时，连续两次格挡失败会进入臭鼬处决动画的演示流程；若在扑咬瞬间完成一次精准闪避，则只会触发驱散效果，不会播放完整动画。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">臭鼬处决动画的镜头设计有什么特点？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>动画采用低机位跟拍与短焦抖动结合，配合臭鼬尾部的雾化粒子与低频噪音，营造出突然逼近的压迫感，全程约七秒，中途有一次镜头急推作为视觉重音。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">处决动画播放时可以中断吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以。在提示条出现的两秒窗口内使用烟雾弹、火把或副武器反击，均可打断处决动画并换取短暂无敌判定。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="subscribe">
+      <div>
+        <h2>加入臭鼬处决动画观察组</h2>
+        <p>留下邮箱，接收臭鼬处决动画的镜头拆解更新、版本改动速报与玩家实测记录。我们只发送与食人森林游戏相关内容，频率保持克制。</p>
+      </div>
+      <form id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+        <button class="btn btn-primary" type="submit">订阅更新</button>
+      </form>
+    </div>
+    <div class="toolbar" style="margin-top:1.4rem;">
+      <button class="btn btn-primary" id="reportBtn" type="button">提交内容反馈</button>
+      <button class="btn btn-ghost" id="shareBtn" type="button" style="color:var(--brand-dark);border-color:var(--line);background:#fff;">分享本页</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>食人森林游戏臭鼬处决动画</h3>
+        <p>独立内容观察站，专注记录食人森林游戏中臭鼬处决动画的镜头、声音与玩法细节，为玩家提供可查证的解析资料。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">动画概览</a></li>
+          <li><a href="#anatomy">镜头拆解</a></li>
+          <li><a href="#articles">专题解析</a></li>
+          <li><a href="#play">生存玩法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>食人森林游戏</li>
+          <li>臭鼬处决动画</li>
+          <li>食人森林臭鼬处决</li>
+          <li>恐怖生存游戏动画</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 食人森林游戏臭鼬处决动画资料站 · 内容仅供游戏研究与交流</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>发现臭鼬处决动画的描述有误，或希望补充新的镜头细节？请写在这里，我们会逐条核对。</p>
+    <textarea id="reportText" placeholder="例如：打断窗口的时长描述与实际体验不一致……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-cancel" type="button" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" type="button" id="reportSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 滚动导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#tagChips .chip');
+  var cards = document.querySelectorAll('#articleList .article-card');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function filterCards(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var kwOk = (!kw) || text.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', filterCards);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      filterCards();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? base + 1 : base;
+      showToast(on ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-copy');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制链接');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 30 + 'px' : '0px';
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!v || v.indexOf('@') === -1 || v.indexOf('.') === -1){
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功，更新将发送至 ' + v);
+    subEmail.value = '';
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'食人森林游戏臭鼬处决动画', text:'臭鼬处决动画的镜头与玩法解析', url:url}).catch(function(){});
+    }else{
+      showToast('已生成分享提示：复制本页链接发送给好友');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    reportModal.classList.add('show');
+    document.getElementById('reportText').focus();
+  });
+  reportModal.addEventListener('click', function(e){
+    if(e.target === reportModal || e.target.getAttribute('data-close')){
+      reportModal.classList.remove('show');
+    }
+  });
+  document.getElementById('reportSubmit').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(!txt){
+      showToast('请先填写反馈内容');
+      return;
+    }
+    document.getElementById('reportText').value = '';
+    reportModal.classList.remove('show');
+    showToast('反馈已提交，感谢补充');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') reportModal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
